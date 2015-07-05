@@ -14,7 +14,7 @@
 ![http://1.bp.blogspot.com/-HbFHTI1LQfY/UKyq7rGgEvI/AAAAAAAADmw/CK5eokMh1Wk/s1600/pizza+margherita.jpg](http://1.bp.blogspot.com/-HbFHTI1LQfY/UKyq7rGgEvI/AAAAAAAADmw/CK5eokMh1Wk/s1600/pizza+margherita.jpg)
 
 ## Offer me and my girlfriend a "Tiramisù" at Pompi's in the center of Rome... to update the caffeine blood concentration! [![](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=LJXCLX64T7Z74&lc=GB&item_name=Lucene%20App%20Engine%20Project&item_number=LuceneAppEngine&amount=7%2e00&currency_code=EUR&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted)
-[](http://www.barpompi.it/wp-content/themes/think/scripts/timthumb.php?src=http://www.barpompi.it/wp-content/gallery/tiramisu/DIO_9456.jpg&w=473&h=473&q=100&zc=1)
+![http://www.barpompi.it/wp-content/themes/think/scripts/timthumb.php?src=http://www.barpompi.it/wp-content/gallery/tiramisu/DIO_9456.jpg&w=473&h=473&q=100&zc=1](http://www.barpompi.it/wp-content/themes/think/scripts/timthumb.php?src=http://www.barpompi.it/wp-content/gallery/tiramisu/DIO_9456.jpg&w=473&h=473&q=100&zc=1)
 
 ## Offer me a lunch with spaghetti... to eat well! [![](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=LJXCLX64T7Z74&lc=GB&item_name=Lucene%20App%20Engine%20Project&item_number=LuceneAppEngine&amount=15%2e00&currency_code=EUR&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted)
 ![http://www.cookingclassy.com/wp-content/uploads/2012/11/spaghetti+with+meat+sauce11.jpg](http://www.cookingclassy.com/wp-content/uploads/2012/11/spaghetti+with+meat+sauce11.jpg)
