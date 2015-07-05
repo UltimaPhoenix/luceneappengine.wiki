@@ -11,8 +11,8 @@
 * Blog
  * [Author Blog](http://co-de-generation.blogspot.it/)
 * External links
- * [LAE Live Demo Application](http://bigtable-lucene.appspot.com/)
- * [LAE Usage Examples](https://github.com/UltimaPhoenix/lucene-appengine-examples)
+ * [Live Demo Application](http://bigtable-lucene.appspot.com/)
+ * [Live Demo Sources](https://github.com/UltimaPhoenix/lucene-appengine-examples)
  * [LAE API](http://maven-site.luceneappengine.googlecode.com/git/apidocs/index.html)
  * [Google App Engine Docs](https://cloud.google.com/appengine/docs/java/)
  * [Maven Site](http://maven-site.luceneappengine.googlecode.com/git/index.html)
