@@ -40,7 +40,3 @@ Coming Soon:
   * 03-04-2014 Released New LAE-1.0.3 on [Maven central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.googlecode.luceneappengine%22)
   * 03-04-2014 Discontinued Objecfity 3 support, if you need it refer to the [old site](https://code.google.com/p/lucene-appengine)
   * 03-04-2014 Discontinued Lucene 3.6.x support, if you need it refer to the [old site](https://code.google.com/p/lucene-appengine)
-
-## Development
-If you like this project, you can [choose a kind of donation here](Donate.md) or give a free donation
-[![](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=LJXCLX64T7Z74&lc=GB&item_name=Lucene%20App%20Engine%20Project&item_number=LuceneAppEngine&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted). Thanks for your support!
