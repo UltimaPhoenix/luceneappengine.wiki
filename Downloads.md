@@ -1,0 +1,1 @@
+**You can download artifact directly from [Maven Central](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.googlecode.luceneappengine%22%20AND%20a%3A%22luceneappengine%22).**
