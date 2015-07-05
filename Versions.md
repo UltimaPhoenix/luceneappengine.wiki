@@ -1,5 +1,5 @@
 # Features and compatibility matrix for Lucene/LAE
-| **Release** | **LAE** | **Lucene** | **Memcached enabled** | **Deprecated** | **Java** | **Objectify** | **Guava** |
+| **Release** | **LAE** | **Lucene** | **Memcached** | **Deprecated** | **Java** | **Objectify** | **Guava** |
 |:-----------------|:----------------|:-------------------|:----------------------|:---------------|:-------------|:--------------|:----------|
 | 2015-07-05       | 3.0.0           | 5.0.x              | Yes                   | No             | **1.7**      | 5.1.x         | 18.x      |
 | 2014-09-17       | 2.2.0           | 4.9.x, 4.10.x      | Yes                   | No             | **1.7**      | 5.0.x         | 17.x      |
