@@ -28,7 +28,7 @@ Every version in released with the same groupId and artifactId so you can manage
 		</dependency>
 		<dependency>
         		<groupId>org.apache.lucene</groupId>
-                	<artifactId>lucene-core</artifactId>
+			<artifactId>lucene-core</artifactId>
 	        	<version>${lucene.version}</version>
         	</dependency>
 	        <dependency>
