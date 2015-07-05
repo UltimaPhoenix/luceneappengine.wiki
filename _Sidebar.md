@@ -1,3 +1,13 @@
+### Table of Contents
+* [Configuration](Usage-and-Configuration)
+  * [Compatibility matrix with Lucene](Versions)
+  * [Technology Stack](Technology-Stack)
+  * Known Issues
+    * [DeployIssueRamUsageEstimator](Missconfiguration-Issue)
+  * [Downloads](Downloads)
+  * [Support Us](Donate)
+
+### Useful links
 * [Author Blog](http://co-de-generation.blogspot.it/)
 * [Maven Site](http://maven-site.luceneappengine.googlecode.com/git/index.html)
 * [LAE API](http://maven-site.luceneappengine.googlecode.com/git/apidocs/index.html)
