@@ -1,6 +1,3 @@
-Lucene App Engine project (aka LAE)
-===============
-
 This project provides a directory useful to build Lucene and Google App Engine powered applications.
 
 ![https://lucene.apache.org/images/lucene_logo_green_300.png](https://lucene.apache.org/images/lucene_logo_green_300.png) ![https://www.google.com/accounts/ah/appengine.jpg](https://www.google.com/accounts/ah/appengine.jpg)
