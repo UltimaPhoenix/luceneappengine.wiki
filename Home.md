@@ -4,8 +4,8 @@ This project provides a directory useful to build Lucene and Google App Engine p
 
 Main Features:
   * LAE 3.0.x compatible with Lucene 5.0.x
-  * LAE 2.2.x compatible with Lucene 4.10.x, 4.9.x (**needs Java 7**, I will not say it anymore)
-  * LAE 2.1.x compatible with Lucene 4.9.x (**needs Java 7**)
+  * LAE 2.2.x compatible with Lucene 4.10.x, 4.9.x
+  * LAE 2.1.x compatible with Lucene 4.9.x (**needs Java 7**, I will not say it anymore)
   * LAE 2.0.x compatible with Lucene 4.8.x (**needs Java 7**)
   * LAE 1.2.x compatible with Lucene 4.7.x
   * LAE 1.1.x compatible with Lucene 4.6.x
