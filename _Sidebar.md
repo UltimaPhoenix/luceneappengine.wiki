@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Configuration](Usage-and-Configuration)
-  * [Compatibility matrix with Lucene](Versions)
+  * [Compatibility matrix](Versions)
   * [Technology Stack](Technology-Stack)
   * Known Issues
     * [DeployIssueRamUsageEstimator](Missconfiguration-Issue)
