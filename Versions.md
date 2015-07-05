@@ -1,14 +1,14 @@
 # Features and compatibility matrix for Lucene/LAE
-| Release    | LAE   | Lucene | Memcached | Deprecated | Java | Objectify | Guava |
-|-----------|------|:-----------|:----|:----|:--------|:------|:-----|
-| 2015-07-05 | 3.0.0 | 5.0.x      | Yes | No  | 1.7 | 5.1.x | 18.x |
-| 2014-09-17 | 2.2.0 | 4.[9,10].x | Yes | No  | 1.7 | 5.0.x | 17.x |
-| 2014-08-10 | 2.1.0 | 4.9.x      | Yes | No  | 1.7 | 5.0.x | 17.x |
-| 2014-07-23 | 2.0.1 | 4.8.x      | Yes | No  | 1.7 | 5.0.x | 17.x |
-| 2014-05-20 | 2.0.0 | 4.8.x      | Yes | Yes | 1.7 | 4.1.x | 14.x |
-| 2014-04-05 | 1.2.0 | 4.7.x      | Yes | Yes | 1.6 | 4.1.x | 14.x |
-| 2014-04-05 | 1.1.0 | 4.6.x      | Yes | Yes | 1.6 | 4.1.x | 14.x |
-| 2014-03-04 | 1.0.3 | 4.[0-5].x  | Yes | Yes | 1.6 | 4.0   | 14.x |
+| ReleaseDate | LAE   | Lucene | Memcached | Deprecated | Java | Objectify | Guava |
+|:------------|:------|:-----------|:----|:----|:--------|:------|:-----|
+| 2015-07-05  | 3.0.0 | 5.0.x      | Yes | No  | 1.7 | 5.1.x | 18.x |
+| 2014-09-17  | 2.2.0 | 4.[9,10].x | Yes | No  | 1.7 | 5.0.x | 17.x |
+| 2014-08-10  | 2.1.0 | 4.9.x      | Yes | No  | 1.7 | 5.0.x | 17.x |
+| 2014-07-23  | 2.0.1 | 4.8.x      | Yes | No  | 1.7 | 5.0.x | 17.x |
+| 2014-05-20  | 2.0.0 | 4.8.x      | Yes | Yes | 1.7 | 4.1.x | 14.x |
+| 2014-04-05  | 1.2.0 | 4.7.x      | Yes | Yes | 1.6 | 4.1.x | 14.x |
+| 2014-04-05  | 1.1.0 | 4.6.x      | Yes | Yes | 1.6 | 4.1.x | 14.x |
+| 2014-03-04  | 1.0.3 | 4.[0-5].x  | Yes | Yes | 1.6 | 4.0   | 14.x |
 
 # Features and compatibility matrix for Lucene/LAE 3.x.x
 Discontinued, refer to [previous site](https://code.google.com/p/lucene-appengine)
