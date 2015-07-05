@@ -37,13 +37,13 @@ Every version in released with the same groupId and artifactId so you can manage
 		<version>${lucene.version}</version>
 	</dependency>
 ...
-	</dependencies>
-	<properties>
-		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<maven.compiler.source>1.7</maven.compiler.source>
-		<maven.compiler.target>1.7</maven.compiler.target>
-		<lucene.version>[Your Lucene version]</lucene.version>
-		<lucene.appengine.version>[Your LAE version]</lucene.appengine.version>
+</dependencies>
+<properties>
+	<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+	<maven.compiler.source>1.7</maven.compiler.source>
+	<maven.compiler.target>1.7</maven.compiler.target>
+	<lucene.version>[Your Lucene version]</lucene.version>
+	<lucene.appengine.version>[Your LAE version]</lucene.appengine.version>
 ...
-	</properties>
+</properties>
 ```
