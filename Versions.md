@@ -20,22 +20,22 @@ if you want the latest snapshot add the sonatype snapshot repository https://oss
 
 Every version in released with the same groupId and artifactId so you can manage the release of every new  version with a maven properties and
 ```
-	<dependencies>
-		<dependency>
-			<groupId>com.googlecode.luceneappengine</groupId>
-			<artifactId>luceneappengine</artifactId>
-			<version>${lucene.appengine.version}</version>
-		</dependency>
-		<dependency>
-        		<groupId>org.apache.lucene</groupId>
-			<artifactId>lucene-core</artifactId>
-	        	<version>${lucene.version}</version>
-        	</dependency>
-	        <dependency>
-			<groupId>org.apache.lucene</groupId>
-			<artifactId>lucene-analyzers-common</artifactId>
-	        	<version>${lucene.version}</version>
-		</dependency>
+<dependencies>
+	<dependency>
+		<groupId>com.googlecode.luceneappengine</groupId>
+		<artifactId>luceneappengine</artifactId>
+		<version>${lucene.appengine.version}</version>
+	</dependency>
+	<dependency>
+		<groupId>org.apache.lucene</groupId>
+		<artifactId>lucene-core</artifactId>
+		<version>${lucene.version}</version>
+	</dependency>
+	<dependency>
+		<groupId>org.apache.lucene</groupId>
+		<artifactId>lucene-analyzers-common</artifactId>
+		<version>${lucene.version}</version>
+	</dependency>
 ...
 	</dependencies>
 	<properties>
