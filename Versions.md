@@ -27,15 +27,15 @@ Every version in released with the same groupId and artifactId so you can manage
 			<version>${lucene.appengine.version}</version>
 		</dependency>
 		<dependency>
-        	        <groupId>org.apache.lucene</groupId>
+        		<groupId>org.apache.lucene</groupId>
                 	<artifactId>lucene-core</artifactId>
-	                <version>${lucene.version}</version>
+	        	<version>${lucene.version}</version>
         	</dependency>
 	        <dependency>
-        	        <groupId>org.apache.lucene</groupId>
-                	<artifactId>lucene-analyzers-common</artifactId>
-	                <version>${lucene.version}</version>
-        	</dependency>
+			<groupId>org.apache.lucene</groupId>
+			<artifactId>lucene-analyzers-common</artifactId>
+	        	<version>${lucene.version}</version>
+		</dependency>
 ...
 	</dependencies>
 	<properties>
