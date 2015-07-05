@@ -1,5 +1,5 @@
 # Features and compatibility matrix for Lucene/LAE
-| ReleaseDate | LAE   | Lucene | Memcached | Deprecated | Java | Objectify | Guava |
+| ReleaseDate | LAE   | LuceneVer. | Memcached | Deprecated | Java | Objectify | Guava |
 |:------------|:------|:-----------|:----|:----|:--------|:------|:-----|
 | 2015-07-05  | 3.0.0 | 5.0.x      | Yes | No  | 1.7 | 5.1.x | 18.x |
 | 2014-09-17  | 2.2.0 | 4.[9,10].x | Yes | No  | 1.7 | 5.0.x | 17.x |
