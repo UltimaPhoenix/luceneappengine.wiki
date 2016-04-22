@@ -3,6 +3,10 @@ This project provides a directory useful to build Lucene and Google App Engine p
 ![https://lucene.apache.org/images/lucene_logo_green_300.png](https://lucene.apache.org/images/lucene_logo_green_300.png) ![https://www.google.com/accounts/ah/appengine.jpg](https://www.google.com/accounts/ah/appengine.jpg)
 
 Main Features:
+  * LAE 3.4.x compatible with Lucene 5.5.x
+  * LAE 3.3.x compatible with Lucene 5.4.x
+  * LAE 3.2.x compatible with Lucene 5.3.x
+  * LAE 3.1.x compatible with Lucene 5.2.x, 5.1.x
   * LAE 3.0.x compatible with Lucene 5.0.x
   * LAE 2.2.x compatible with Lucene 4.10.x, 4.9.x
   * LAE 2.1.x compatible with Lucene 4.9.x (**needs Java 7**, I will not say it anymore)
@@ -29,6 +33,11 @@ Coming Soon:
   * buffer management
 
 ## News
+  * 23-04-2016 Released New LAE-3.4.0 compatible with Lucene 5.5.x
+  * 27-12-2015 Released New LAE-3.3.0 compatible with Lucene 5.4.x
+  * 01-11-2015 Released New LAE-3.2.0 compatible with Lucene 5.3.x
+  * 27-09-2015 Released New LAE-3.1.1 compatible with Lucene 5.2.x, 5.1.x 
+  * 13-09-2015 Released New LAE-3.1.0 (broken version: can only read from index)
   * 05-07-2015 Now build with the new released LAE 3.0.0 and LUCENE 5.0.0, this is a major release with breaking changes check below the details
   * 17-09-2014 Released New LAE-2.2.0 compatible with Lucene 4.10.x and Lucene 4.9.x (needs Java 7)
   * 10-08-2014 Released New LAE-2.1.0 compatible with Lucene 4.9.x  (needs Java 7)
