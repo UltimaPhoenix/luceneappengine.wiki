@@ -55,17 +55,17 @@ If you are using maven to build/deploy google app engine war add this snippet to
 	<dependency>
 		<groupId>com.googlecode.luceneappengine</groupId>
 		<artifactId>luceneappengine</artifactId>
-		<version>3.0.0</version>
+		<version>3.4.0</version>
 	</dependency>
 	<dependency>
 		<groupId>org.apache.lucene</groupId>
 		<artifactId>lucene-core</artifactId>
-		<version>5.0.0</version>
+		<version>5.5.0</version>
 	</dependency>
 	<dependency>
 		<groupId>org.apache.lucene</groupId>
 		<artifactId>lucene-analyzers-common</artifactId>
-		<version>5.0.0</version>
+		<version>5.5.0</version>
 	</dependency>
 ....
 </dependencies>
