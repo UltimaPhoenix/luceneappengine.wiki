@@ -14,7 +14,7 @@ GaeDirectory directory = new GaeDirectory("anotherIndexName");
 A complete example with source code [lucene-appengine-examples](http://code.google.com/p/lucene-appengine-examples)
 
 ## Configuration
-Add into your _WEB-INF/web.xml_ the objectify servlet (see [objectify documenation for details and alternatives](https://code.google.com/p/objectify-appengine/wiki/Setup#Enable_ObjectifyFilter_for_your_requests)):
+Add into your _WEB-INF/web.xml_ the objectify servlet (see [objectify documentation for details and alternatives](https://code.google.com/p/objectify-appengine/wiki/Setup#Enable_ObjectifyFilter_for_your_requests)):
 ```
 <web-app …>
     …
@@ -48,7 +48,7 @@ Add into your _WEB-INF/appengine-web.xml_:
 **WARNING**: If you are using a SNAPSHOT version of LAE using Maven, you must add the specific jar name of the snapshot, you can see the specific jar name typing on command line _'mvn clean package && ls -lR target/ | grep lucene-appengine'_
 
 ## Maven
-If you are using maven to build/deploy google app engine war add this snippet to import the lucene directory
+If you are using maven to build/deploy google app engine war add this snippet to import the lucene directory, remember the [compatibility matrix](Versions)
 ```
 <dependencies>
 	<!-- Declare dependencies in this order -->
