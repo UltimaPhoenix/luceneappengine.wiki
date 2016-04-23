@@ -15,6 +15,6 @@
  * [Live Demo Sources](https://github.com/UltimaPhoenix/lucene-appengine-examples)
  * [LAE API](http://maven-site.luceneappengine.googlecode.com/git/apidocs/index.html)
  * [Google App Engine Docs](https://cloud.google.com/appengine/docs/java/)
- * [Maven Site](http://maven-site.luceneappengine.googlecode.com/git/index.html)
+ * [Maven Site](http://maven-site.luceneappengine.googlecode.com/git/index.html) (old)
 * Groups
  * [Users Group](http://groups.google.com/group/lucene-appengine)
