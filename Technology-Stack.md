@@ -1,4 +1,4 @@
-  * [Apache Lucene](http://lucene.apache.org) 4.0.x or 4.1.x or 4.2.x or 4.3.x or 4.4.x or 4.5.x or 4.6.x or 4.7.x or 4.8.x or 4.9.x or 4.10.x or 5.0.x or 5.1.x or 5.2.x or 5.3.x or 5.4.x or 5.5.x
+  * [Apache Lucene](http://lucene.apache.org) 4.0.x or 4.1.x or 4.2.x or 4.3.x or 4.4.x or 4.5.x or 4.6.x or 4.7.x or 4.8.x or 4.9.x or 4.10.x or 5.0.x or 5.1.x or 5.2.x or 5.3.x or 5.4.x, 5.5.x, 7.1.x, 7.2.x, 7.3.x
   * [Objectify](http://code.google.com/p/objectify-appengine) 4.1 or 5.1.5 depends on LAE version
   * [Guava](https://code.google.com/p/guava-libraries/)
     * 14.0.1, for versions before LAE-2.0.1 (exclusive); inherited from Objectify 4.1
