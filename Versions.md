@@ -1,7 +1,8 @@
 # Features and compatibility matrix for Lucene/LAE
 | ReleaseDate | LAE   | LuceneVer. | Memcached | Deprecated | Java | Objectify | Guava |
 |:------------|:------|:-----------|:----|:----|:--------|:------|:-----|
-| 2018-06-14  | 4.2.0 | 7.3.x      | Yes | No  | 1.8 | 5.1.x | 18.x |
+| 2019-06-23  | 4.3.0 | 8.1.x      | Yes | No  | 1.8 | 5.1.x | 18.x |
+| 2018-06-14  | 4.2.0 | 7.[3,4,5,6,7].x, 8.0.x| Yes | No  | 1.8 | 5.1.x | 18.x |
 | 2018-06-12  | 4.1.0 | 7.2.x      | Yes | No  | 1.8 | 5.1.x | 18.x |
 | 2018-06-12  | 4.0.0 | 7.1.x      | Yes | No  | 1.8 | 5.1.x | 18.x |
 | 2016-04-23  | 3.4.0 | 5.5.x      | Yes | No  | 1.7 | 5.1.x | 18.x |
@@ -48,8 +49,8 @@ Every version in released with the same groupId and artifactId so you can manage
 </dependencies>
 <properties>
 	<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-	<maven.compiler.source>1.7</maven.compiler.source>
-	<maven.compiler.target>1.7</maven.compiler.target>
+	<maven.compiler.source>1.8</maven.compiler.source>
+	<maven.compiler.target>1.8</maven.compiler.target>
 	<lucene.version>[Your Lucene version]</lucene.version>
 	<lucene.appengine.version>[Your LAE version]</lucene.appengine.version>
 ...
