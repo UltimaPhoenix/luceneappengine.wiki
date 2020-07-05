@@ -1,12 +1,17 @@
+LuceneAppEngine (aka LAE) [![Build Status](https://travis-ci.org/UltimaPhoenix/luceneappengine.svg?branch=master)](https://travis-ci.org/UltimaPhoenix/luceneappengine) [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.luceneappengine/luceneappengine/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.luceneappengine/luceneappengine) [![Javadocs](https://www.javadoc.io/badge/com.googlecode.luceneappengine/luceneappengine.svg?color=blue)](https://www.javadoc.io/doc/com.googlecode.luceneappengine/luceneappengine) [![Codacy Badge](https://api.codacy.com/project/badge/Grade/0066683d0eeb4dfa82e0d387c46a9a2d)](https://www.codacy.com/app/UltimaPhoenix/luceneappengine?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=UltimaPhoenix/luceneappengine&amp;utm_campaign=Badge_Grade)
+===============
+
 This project provides a directory useful to build Lucene and Google App Engine powered applications.
 
-![https://lucene.apache.org/images/lucene_logo_green_300.png](https://lucene.apache.org/images/lucene_logo_green_300.png) ![https://www.google.com/accounts/ah/appengine.jpg](https://www.google.com/accounts/ah/appengine.jpg)
+![https://lucene.apache.org/theme/images/lucene/lucene_logo_green_300.png](https://lucene.apache.org/theme/images/lucene/lucene_logo_green_300.png) ![https://www.google.com/accounts/ah/appengine.jpg](https://www.google.com/accounts/ah/appengine.jpg)
 
 Live Demo:
  * See it in action ([live demo site](https://bigtable-lucene.appspot.com)) or check the [source code](https://github.com/UltimaPhoenix/lucene-appengine-examples)
 
 Main Features:
-  * LAE 4.2.x compatible with Lucene 7.3.x
+  * LAE 4.4.x compatible with Lucene 8.2.x, 8.3.x, 8.4.x, 8.5.x
+  * LAE 4.3.x compatible with Lucene 8.1.x
+  * LAE 4.2.x compatible with Lucene 7.3.x, 7.4.x, 7.5.x, 7.6.x, 7.7.x, 8.0.x
   * LAE 4.1.x compatible with Lucene 7.1.x, 7.2.x
   * LAE 4.0.x compatible with Lucene 7.0.x (**needs Java 8**, I will not say it anymore)
   * LAE 3.4.x compatible with Lucene 5.5.x
@@ -39,7 +44,24 @@ Coming Soon:
   * buffer management
 
 ## News
-  * 14-06-2018 released LAE 4.2.0
+  * 05-07-2020 published LAE 4.4.0
+  * 07-06-2020 tested LAE 4.4.0 with LUCENE 8.5.2
+  * 18-04-2020 tested LAE 4.4.0 with LUCENE 8.5.1
+  * 21-03-2020 tested LAE 4.4.0 with LUCENE 8.5.0
+  * 19-01-2020 tested LAE 4.4.0 with LUCENE 8.4.1
+  * 12-01-2020 tested LAE 4.4.0 with LUCENE 8.4.0
+  * 08-12-2019 tested LAE 4.4.0 with LUCENE 8.3.1
+  * 07-11-2019 tested LAE 4.4.0 with LUCENE 8.3.0
+  * 10-08-2019 completed LAE 4.4.0 to support Lucene 8.2.x (not yet public release)
+  * 07-07-2019 tested LAE 4.3.0 with LUCENE 8.1.1
+  * 23-06-2019 released LAE 4.3.0 to support LUCENE 8.1.0
+  * 09-06-2019 tested LAE 4.2.0 with LUCENE 7.7.2
+  * 15-05-2019 tested LAE 4.2.0 with LUCENE 8.0.0
+  * 02-03-2019 tested LAE 4.2.0 with LUCENE 7.7.1
+  * 09-02-2019 tested LAE 4.2.0 with LUCENE 7.7.0
+  * 29-12-2018 tested LAE 4.2.0 with LUCENE 7.6.0
+  * 23-09-2018 tested LAE 4.2.0 with LUCENE 7.5.0
+  * 14-06-2018 released LAE 4.2.0 to support LUCENE 7.4.0
   * 12-06-2018 released LAE 4.0.0 and 4.1.0 to maven central
   * 19-05-2018 tested LAE 4.1.0 with LUCENE 7.3.1
   * 14-04-2018 tested LAE 4.1.0 with LUCENE 7.3.0
