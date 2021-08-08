@@ -1,6 +1,8 @@
 # Features and compatibility matrix for Lucene/LAE
 | ReleaseDate | LAE   | LuceneVer. | Memcached | Deprecated | Java | Objectify | Guava |
 |:------------|:------|:-----------|:----|:----|:--------|:------|:-----|
+| 2021-08-08  | 4.5.1 | 8.6.x, 8.7.x, 8.8.x, 8.9.x| Yes | No  | 1.8 | 5.1.x | 18.x |
+| 2020-07-26  | 4.5.0 | 8.6.x, 8.7.x, 8.8.x, 8.9.x| Yes | Yes  | 1.8 | 5.1.x | 18.x |
 | 2020-07-05  | 4.4.0 | 8.2.x, 8.3.x, 8.4.x, 8.5.x| Yes | No  | 1.8 | 5.1.x | 18.x |
 | 2019-06-23  | 4.3.0 | 8.1.x      | Yes | No  | 1.8 | 5.1.x | 18.x |
 | 2018-06-14  | 4.2.0 | 7.3.x, 7.4.x, 7.5.x, 7.6.x, 7.7.x, 8.0.x| Yes | No  | 1.8 | 5.1.x | 18.x |
